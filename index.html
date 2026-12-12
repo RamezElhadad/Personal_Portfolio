@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -5,13 +6,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description"
+        content="Ramez Elhadad - Computer Science student at UMBC, aspiring software engineer, and competitive swimming coach.">
+
     <title>Ramez Elhadad | Portfolio</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+
     <script src="js/main.js" defer></script>
+    <script src="js/background.js" defer></script>
 </head>
 
 <body>
+
+    <!-- ==================== NAVIGATION ==================== -->
 
     <header class="site-header">
 
@@ -25,7 +34,7 @@
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#education">Education</a></li>
-                <li><a href="#personal">My Story</a></li>
+                <li><a href="#personal">Beyond the Code</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
 
@@ -34,103 +43,332 @@
     </header>
 
     <main>
+
+        <!-- ==================== HERO ==================== -->
+
         <section id="home" class="hero">
+
             <p class="terminal-label">$ whoami</p>
+
             <h1>Ramez Elhadad</h1>
-            <p class="hero-sub">Computer Science Student at UMBC
-                &amp; Aspiring Software Engineer
+
+            <p class="hero-subtitle">
+                Computer Science Student &amp; Aspiring Software Engineer
             </p>
-            <p class="hero-desc">CS student at University of Maryland Baltimore County, UMBC,
-                graduating in May 2027. Interested in software engineering, database systems, and AI/ML
+
+            <p class="hero-description">
+                Computer Science student at the University of Maryland,
+                Baltimore County (UMBC), graduating in May 2027.
+                Interested in software engineering, database systems,
+                and artificial intelligence.
             </p>
+
             <div class="hero-actions">
-                <a class="btn btn-pri" href="#projects">View Projects</a>
-                <a class="btn btn-sec" href="#contact">Get in Touch</a>
+
+                <a class="btn btn-primary" href="#projects">
+                    View Projects
+                </a>
+
+                <a class="btn btn-secondary" href="#contact">
+                    Get in Touch
+                </a>
+
+                <a class="btn btn-secondary"
+                    href="assets/documents/Ramez_Elhadad_Resume.pdf"
+                    download>
+                    Download Resume
+                </a>
+
             </div>
+
             <div class="social-links">
-                <a href="https://www.github.com/RamezElhadad">GitHub</a>
-                <a href="https://www.linkedin.com/in/ramezelhadad">LinkedIn</a>
+
+                <a href="https://github.com/RamezElhadad">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/ramezelhadad">
+                    LinkedIn
+                </a>
+
             </div>
+
         </section>
-        <section id="about">
-            <h2>About</h2>
-            <p>My Story will go here</p>
+
+        <!-- ==================== ABOUT ==================== -->
+
+        <section id="about" class="about-section">
+
+            <h2>About Me</h2>
+
+            <div class="about-content">
+
+                <div class="about-text">
+
+                    <h3>From Competitive Swimming to Computer Science</h3>
+
+                    <p>
+                        I am a Computer Science student at UMBC with
+                        interests in software engineering, database
+                        systems, and artificial intelligence. I enjoy
+                        understanding how systems work, solving technical
+                        problems, and building applications that serve
+                        a meaningful purpose.
+                    </p>
+
+                    <p>
+                        My educational journey began with web development
+                        in Madrid, Spain, and continued in the United
+                        States, where I earned an associate degree in
+                        Computer Science before transferring to UMBC.
+                    </p>
+
+                    <p>
+                        Beyond technology, my background as a competitive
+                        swimmer, swimming instructor, and coach has shaped
+                        my approach to discipline, leadership, teamwork,
+                        and continuous improvement.
+                    </p>
+
+                    <p>
+                        I am currently seeking opportunities to apply
+                        my technical knowledge, gain industry experience,
+                        and continue growing as a software engineer.
+                    </p>
+
+                </div>
+
+                <div class="about-highlights">
+
+                    <article class="highlight-card">
+                        <h3>May 2027</h3>
+                        <p>Expected Graduation</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <h3>4.0 GPA</h3>
+                        <p>Associate Degree in Computer Science</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <h3>3 Languages</h3>
+                        <p>English, Arabic, and Spanish</p>
+                    </article>
+
+                    <article class="highlight-card">
+                        <h3>International Background</h3>
+                        <p>Education in Spain and the United States</p>
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
+
+        <!-- ==================== PROJECTS ==================== -->
+
         <section id="projects" class="projects-section">
 
             <h2>Projects</h2>
 
             <p class="section-description">
-                A collection of academic and personal projects
+                A collection of academic, personal, and hackathon projects
                 demonstrating my technical skills and interests.
             </p>
 
             <div class="project-grid">
 
-                <article class="project-card">
+                <!-- Windows Focus Rescue -->
 
-                    <h3>Windows Focus Rescue for hackUMBC26</h3>
+                <article class="project-card featured-project">
+
+                    <p class="project-label">Featured Project | hackUMBC 2026</p>
+
+                    <h3>Windows Focus Rescue</h3>
 
                     <p class="project-description">
-                        Designed a Python program with my group mates for hackUMBC26,
-                        The ideas was to build a screen time look alike app for Windows.
-                        This was my first Agentic Engineering project.    
+                        Collaborated with a team at hackUMBC 2026 to develop
+                        a screen-time management application for Windows
+                        using Python and Tkinter. This project introduced
+                        me to agentic engineering and AI-assisted software
+                        development in a collaborative, time-constrained
+                        environment.
                     </p>
 
                     <ul class="tech-stack">
                         <li>Python</li>
                         <li>Tkinter</li>
                         <li>Prompt Engineering</li>
+                        <li>Agentic Engineering</li>
                     </ul>
 
                     <div class="project-links">
+
                         <a href="https://github.com/RamezElhadad/Windows_Focuse_Rescue_hackUMBC26">
-                            Windows Focus Rescue
+                            View Repository
                         </a>
+
                     </div>
 
                 </article>
+
+                <!-- Student Records Database -->
+
                 <article class="project-card">
 
-                    <h3>Student Records Database</h3>
+                    <h3>Student Records Management System</h3>
 
                     <p class="project-description">
                         Designed a relational database to manage student
                         records and integrated it with a Java application
-                        for data retrieval and manipulation. Implementing the GUI using
-                        Java Swing was very challenging but rewarding.
+                        for data retrieval and manipulation. Developed a
+                        graphical user interface using Java Swing, gaining
+                        practical experience in database integration and
+                        desktop application development.
                     </p>
 
                     <ul class="tech-stack">
                         <li>Java</li>
                         <li>MySQL</li>
-                        <li>PL/SQL</li>
+                        <li>SQL</li>
                         <li>Java Swing</li>
                     </ul>
 
                     <div class="project-links">
+
                         <a href="https://github.com/RamezElhadad/Java_Managment_System">
-                            Student Records
+                            View Repository
                         </a>
+
                     </div>
 
                 </article>
+
+                <!-- Banking System -->
+
                 <article class="project-card">
 
-                    <h3>Fictional Banking System</h3>
+                    <h3>Banking System Simulation</h3>
 
                     <p class="project-description">
-                        Designed a relational database to manage customer
-                        records, transaction history, and ATMs information 
-                        and integrated it with a Java application
-                        for data retrieval and manipulation. This was a school project
-                        and it was my first OOP implementation.
+                        Developed a Java-based banking system to simulate
+                        customer account management, transaction history,
+                        and ATM operations. This academic project was my
+                        first practical implementation of object-oriented
+                        programming principles.
                     </p>
 
                     <ul class="tech-stack">
                         <li>Java</li>
                         <li>OOP</li>
+                    </ul>
+
+                </article>
+
+                <!-- Calculator -->
+
+                <article class="project-card">
+
+                    <h3>Java Swing Calculator</h3>
+
+                    <p class="project-description">
+                        Developed a desktop calculator using Java and
+                        Java Swing to perform basic arithmetic operations.
+                        The project strengthened my understanding of
+                        graphical user interface design, event-driven
+                        programming, and object-oriented development.
+                    </p>
+
+                    <ul class="tech-stack">
+                        <li>Java</li>
                         <li>Java Swing</li>
+                        <li>OOP</li>
+                        <li>Event-Driven Programming</li>
+                    </ul>
+
+                    <div class="project-links">
+
+                        <a href="https://github.com/RamezElhadad/Calculator_Java_Swing">
+                            View Repository
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- Data Structures -->
+
+                <article class="project-card">
+
+                    <h3>Data Structures &amp; Algorithms</h3>
+
+                    <p class="project-description">
+                        Implemented fundamental data structures and
+                        algorithms in C++ as part of my computer science
+                        coursework at UMBC. Projects involved arrays,
+                        linked lists, stacks, queues, trees, heaps,
+                        hash tables, and graphs, strengthening my
+                        understanding of algorithmic problem-solving
+                        and object-oriented design.
+                    </p>
+
+                    <ul class="tech-stack">
+                        <li>C++</li>
+                        <li>OOP</li>
+                        <li>Data Structures</li>
+                        <li>Algorithms</li>
+                    </ul>
+
+                </article>
+
+                <!-- Operating Systems -->
+
+                <article class="project-card">
+
+                    <h3>Operating Systems &amp; Systems Programming</h3>
+
+                    <p class="project-description">
+                        Completed operating systems projects at UMBC
+                        involving kernel-level programming in C within
+                        a Linux environment. These projects strengthened
+                        my understanding of operating system internals
+                        and low-level software development.
+                    </p>
+
+                    <ul class="tech-stack">
+                        <li>C</li>
+                        <li>Linux</li>
+                        <li>Systems Programming</li>
+                        <li>Operating Systems</li>
+                    </ul>
+
+                </article>
+
+                <!-- Additional Projects -->
+
+                <article class="project-card">
+
+                    <h3>Additional Academic Projects</h3>
+
+                    <p class="project-description">
+                        Developed a variety of academic applications and
+                        websites throughout my education at Clara del Rey
+                        in Madrid, Howard Community College, and UMBC.
+                        Projects included interactive games such as
+                        Tic-Tac-Toe, Rock-Paper-Scissors, and Battleship,
+                        as well as recipe websites, blogs, and other
+                        web development exercises.
+                    </p>
+
+                    <ul class="tech-stack">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>XML</li>
+                        <li>MySQL</li>
                     </ul>
 
                 </article>
@@ -138,30 +376,471 @@
             </div>
 
         </section>
-        <section id="skills">
-            <h2>Skills</h2>
-            <p>My skills</p>
+
+        <!-- ==================== TECHNICAL SKILLS ==================== -->
+
+        <section id="skills" class="skills-section">
+
+            <h2>Technical Skills</h2>
+
+            <p class="section-description">
+                Technologies, tools, and computer science concepts
+                I have worked with throughout my academic and
+                personal projects.
+            </p>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+
+                    <h3>Programming Languages</h3>
+
+                    <ul class="tech-stack">
+                        <li>Java</li>
+                        <li>C++</li>
+                        <li>C</li>
+                        <li>Python</li>
+                        <li>JavaScript</li>
+                        <li>Ruby</li>
+                        <li>SML</li>
+                    </ul>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Web Development</h3>
+
+                    <ul class="tech-stack">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>XML</li>
+                        <li>Responsive Web Design</li>
+                    </ul>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Databases</h3>
+
+                    <ul class="tech-stack">
+                        <li>SQL</li>
+                        <li>MySQL</li>
+                        <li>Relational Databases</li>
+                        <li>Database Design</li>
+                    </ul>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Tools &amp; Environments</h3>
+
+                    <ul class="tech-stack">
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>Linux</li>
+                        <li>VS Code</li>
+                    </ul>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Computer Science Fundamentals</h3>
+
+                    <ul class="tech-stack">
+                        <li>Object-Oriented Programming</li>
+                        <li>Data Structures</li>
+                        <li>Algorithms</li>
+                        <li>Operating Systems</li>
+                        <li>Problem-Solving</li>
+                    </ul>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>Application Development</h3>
+
+                    <ul class="tech-stack">
+                        <li>Java Swing</li>
+                        <li>Tkinter</li>
+                        <li>GUI Development</li>
+                        <li>Event-Driven Programming</li>
+                    </ul>
+
+                </article>
+
+                <article class="skill-card">
+
+                    <h3>AI-Assisted Development</h3>
+
+                    <ul class="tech-stack">
+                        <li>Prompt Engineering</li>
+                        <li>Agentic Engineering</li>
+                        <li>AI-Assisted Coding</li>
+                    </ul>
+
+                </article>
+
+            </div>
+
         </section>
-        <section id="experience">
+
+        <!-- ==================== EXPERIENCE ==================== -->
+
+        <section id="experience" class="experience-section">
+
             <h2>Professional Experience</h2>
-            <p>Work experience will go here</p>
+
+            <p class="section-description">
+                Professional experiences that have shaped my leadership,
+                communication, teamwork, and problem-solving abilities.
+            </p>
+
+            <div class="timeline">
+
+                <!-- Life Time -->
+
+                <article class="timeline-item">
+
+                    <div class="timeline-header">
+
+                        <h3>Swim Instructor &amp; Swim Coach</h3>
+
+                        <p class="organization">Life Time</p>
+
+                        <p class="timeline-date">
+                            <time datetime="2024-07">July 2024</time>
+                            - Present
+                        </p>
+
+                    </div>
+
+                    <ul class="responsibilities">
+
+                        <li>
+                            Provide swimming instruction to more than
+                            35 students weekly.
+                        </li>
+
+                        <li>
+                            Coach more than 30 athletes across
+                            developmental and competitive swimming teams.
+                        </li>
+
+                        <li>
+                            Develop leadership, communication, and
+                            instructional skills through working with
+                            athletes of different ages and abilities.
+                        </li>
+
+                    </ul>
+
+                </article>
+
+                <!-- Howard Community College -->
+
+                <article class="timeline-item">
+
+                    <div class="timeline-header">
+
+                        <h3>Career Ambassador</h3>
+
+                        <p class="organization">
+                            Howard Community College
+                        </p>
+
+                        <p class="timeline-date">
+                            <time datetime="2024-09">September 2024</time>
+                            -
+                            <time datetime="2025-02">February 2025</time>
+                        </p>
+
+                    </div>
+
+                    <ul class="responsibilities">
+
+                        <li>
+                            Assisted students in navigating career
+                            development resources and opportunities.
+                        </li>
+
+                        <li>
+                            Designed more than 25 promotional flyers
+                            for career-related events and initiatives.
+                        </li>
+
+                        <li>
+                            Contributed to a 12% increase in Instagram
+                            engagement or growth.
+                        </li>
+
+                    </ul>
+
+                </article>
+
+                <!-- Target -->
+
+                <article class="timeline-item">
+
+                    <div class="timeline-header">
+
+                        <h3>Fulfillment Team Member</h3>
+
+                        <p class="organization">Target</p>
+
+                        <p class="timeline-date">
+                            <time datetime="2023-07">July 2023</time>
+                            -
+                            <time datetime="2024-08">August 2024</time>
+                        </p>
+
+                    </div>
+
+                    <ul class="responsibilities">
+
+                        <li>
+                            Processed more than 150 customer orders
+                            daily in a fast-paced environment.
+                        </li>
+
+                        <li>
+                            Supported team members and contributed to
+                            efficient daily fulfillment operations.
+                        </li>
+
+                        <li>
+                            Developed time management, adaptability,
+                            and collaborative problem-solving skills.
+                        </li>
+
+                    </ul>
+
+                </article>
+
+            </div>
+
         </section>
-        <section id="education">
+
+        <!-- ==================== EDUCATION ==================== -->
+
+        <section id="education" class="education-section">
+
             <h2>Education</h2>
-            <p>My education will go here</p>
+
+            <p class="section-description">
+                My academic journey across Spain and the United States.
+            </p>
+
+            <div class="timeline">
+
+                <article class="timeline-item">
+
+                    <div class="timeline-header">
+
+                        <h3>Bachelor of Science in Computer Science</h3>
+
+                        <p class="organization">
+                            University of Maryland, Baltimore County
+                        </p>
+
+                        <p class="timeline-date">
+                            Expected Graduation:
+                            <time datetime="2027-05">May 2027</time>
+                        </p>
+
+                    </div>
+
+                    <p>
+                        Pursuing a degree in Computer Science with
+                        interests in software engineering, algorithms,
+                        database systems, operating systems, and
+                        artificial intelligence.
+                    </p>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <div class="timeline-header">
+
+                        <h3>Associate Degree in Computer Science</h3>
+
+                        <p class="organization">
+                            Howard Community College
+                        </p>
+
+                    </div>
+
+                    <p>Graduated with a 4.0 GPA.</p>
+
+                    <p>
+                        Developed a foundation in programming,
+                        object-oriented design, databases, and
+                        computer science fundamentals.
+                    </p>
+
+                </article>
+
+                <article class="timeline-item">
+
+                    <div class="timeline-header">
+
+                        <h3>Web Development Studies</h3>
+
+                        <p class="organization">
+                            Clara del Rey - Madrid, Spain
+                        </p>
+
+                    </div>
+
+                    <p>
+                        Began my technical education through web
+                        development studies, gaining experience
+                        with programming, web technologies, and
+                        relational databases.
+                    </p>
+
+                </article>
+
+            </div>
+
         </section>
-        <section id="personal">
+
+        <!-- ==================== BEYOND THE CODE ==================== -->
+
+        <section id="personal" class="personal-section">
+
             <h2>Beyond the Code</h2>
-            <p>My life story will go here</p>
+
+            <p class="section-description">
+                A little more about who I am outside of computer science.
+            </p>
+
+            <div class="personal-grid">
+
+                <article class="personal-card">
+
+                    <h3>Competitive Swimming</h3>
+
+                    <p>
+                        As a former competitive swimmer and national
+                        champion, swimming has been a significant part
+                        of my life. It taught me discipline, resilience,
+                        consistency, and the importance of working
+                        toward long-term goals.
+                    </p>
+
+                </article>
+
+                <article class="personal-card">
+
+                    <h3>Coaching &amp; Mentorship</h3>
+
+                    <p>
+                        Through coaching and swimming instruction,
+                        I enjoy helping others develop their skills,
+                        overcome challenges, and achieve their goals.
+                        Teaching has also strengthened my ability to
+                        communicate complex ideas effectively.
+                    </p>
+
+                </article>
+
+                <article class="personal-card">
+
+                    <h3>Entrepreneurship</h3>
+
+                    <p>
+                        Running private swimming lessons has given
+                        me practical experience in managing clients,
+                        organizing schedules, and taking ownership
+                        of my work.
+                    </p>
+
+                </article>
+
+                <article class="personal-card">
+
+                    <h3>International Perspective</h3>
+
+                    <p>
+                        Having studied in Spain and the United States,
+                        and speaking English, Arabic, and Spanish,
+                        I value different perspectives, adaptability,
+                        and working with people from diverse backgrounds.
+                    </p>
+
+                </article>
+
+            </div>
+
         </section>
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Contact me</p>
+
+        <!-- ==================== CONTACT ==================== -->
+
+        <section id="contact" class="contact-section">
+
+            <h2>Get in Touch</h2>
+
+            <p class="section-description">
+                I am open to internship opportunities, software
+                engineering roles, technical collaborations, and
+                professional connections.
+            </p>
+
+            <div class="contact-links">
+
+                <a class="btn btn-primary"
+                    href="mailto:elhadadramez@gmail.com">
+                    Email Me
+                </a>
+
+                <a class="btn btn-secondary"
+                    href="https://www.linkedin.com/in/ramezelhadad">
+                    LinkedIn
+                </a>
+
+                <a class="btn btn-secondary"
+                    href="https://github.com/RamezElhadad">
+                    GitHub
+                </a>
+
+                <a class="btn btn-secondary"
+                    href="https://app.joinhandshake.com/profiles/rramezz">
+                    Handshake
+                </a>
+
+                <a class="btn btn-secondary"
+                    href="assets/documents/Ramez_Elhadad_Resume.pdf"
+                    download>
+                    Download Resume
+                </a>
+
+            </div>
+
         </section>
+
     </main>
 
-    <footer>
-        <p>Built by Ramez Elhadad</p>
+    <!-- ==================== FOOTER ==================== -->
+
+    <footer class="site-footer">
+
+        <p>
+            Designed &amp; Developed by Ramez Elhadad
+        </p>
+
+        <p>
+            Built with HTML, CSS, and JavaScript.
+        </p>
+
+        <a href="#home">Back to Top &uarr;</a>
+
     </footer>
 
 </body>
