@@ -3,6 +3,8 @@
    ======================================== */
 
 :root {
+    color-scheme: dark;
+
     /* Colors */
     --color-background: #080d15;
     --color-surface: #101722;
@@ -37,6 +39,36 @@
     /* Transitions */
     --transition-fast: 150ms;
     --transition-normal: 300ms;
+
+    /* Shadows */
+
+    --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.2);
+    --shadow-glow: 0 0 24px rgba(45, 226, 192, 0.12);
+}
+
+/* Light theme */
+
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --color-background: #f8fafc;
+    --color-surface: #ffffff;
+    --color-border: #d5dce5;
+
+    --color-text: #0f172a;
+    --color-text-muted: #475569;
+
+    --color-accent: #087f72;
+    --color-accent-secondary: #4f46e5;
+
+    --shadow-card: 0 8px 24px rgba(15, 23, 42, 0.08);
+    --shadow-glow: 0 0 24px rgba(8, 127, 114, 0.12);
+}
+
+/* Dark theme */
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
 }
 
 /* ========================================
@@ -72,7 +104,6 @@ input,
 textarea {
     font: inherit;
 }
-
 
 /* ========================================
    3. GLOBAL STYLES
@@ -134,7 +165,6 @@ button:focus-visible {
     color: var(--color-background);
 }
 
-
 /* ========================================
    4. GLOBAL LAYOUT
    ======================================== */
@@ -152,6 +182,13 @@ main > section {
 
 main > section:not(:last-child) {
     border-bottom: 1px solid var(--color-border);
+}
+
+main > section > h2::before {
+    content: "// ";
+    color: var(--color-accent);
+    font-family: var(--font-mono);
+    font-weight: 400;
 }
 
 .section-description {
@@ -205,22 +242,6 @@ main > section:not(:last-child) {
     background-color: var(--color-accent);
     color: var(--color-background);
     transform: translateY(-2px);
-}
-
-/* Respect user motion preferences */
-
-@media (prefers-reduced-motion: reduce) {
-    html {
-        scroll-behavior: auto;
-    }
-
-    .btn {
-        transition: none;
-    }
-
-    .btn:hover {
-        transform: none;
-    }
 }
 
 /* ========================================
@@ -302,6 +323,17 @@ main > section:not(:last-child) {
     font-size: clamp(3rem, 8vw, 6rem);
     letter-spacing: -0.04em;
     margin-bottom: var(--space-sm);
+
+    /* Gradient text effect */
+
+    background-image: linear-gradient(135deg,
+            var(--color-accent),
+            var(--color-accent-secondary));
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
 }
 
 .hero-subtitle {
@@ -413,12 +445,14 @@ main > section:not(:last-child) {
 
     transition:
         border-color var(--transition-normal) ease,
-        transform var(--transition-normal) ease;
+        transform var(--transition-normal) ease,
+        box-shadow var(--transition-normal) ease;
 }
 
 .project-card:hover {
     border-color: var(--color-accent);
     transform: translateY(-4px);
+    box-shadow: var(--shadow-glow);
 }
 
 .project-card h3 {
@@ -519,6 +553,191 @@ main > section:not(:last-child) {
 }
 
 /* ========================================
+   12. EXPERIENCE AND EDUCATION TIMELINES
+   ======================================== */
+
+.timeline {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+
+    padding-left: var(--space-lg);
+}
+
+/* Vertical timeline line */
+
+.timeline::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 6px;
+
+    width: 2px;
+
+    background-color: var(--color-border);
+}
+
+/* Individual timeline entry */
+
+.timeline-item {
+    position: relative;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    padding: var(--space-md);
+}
+
+/* Circular timeline marker */
+
+.timeline-item::before {
+    content: "";
+
+    position: absolute;
+    top: 24px;
+    left: calc(-1 * var(--space-lg) + 1px);
+
+    width: 12px;
+    height: 12px;
+
+    background-color: var(--color-accent);
+    border: 2px solid var(--color-background);
+    border-radius: 50%;
+}
+
+.timeline-header {
+    margin-bottom: var(--space-sm);
+}
+
+.timeline-header h3 {
+    margin-bottom: var(--space-xs);
+}
+
+.organization {
+    color: var(--color-accent-secondary);
+    font-weight: 600;
+    margin-bottom: var(--space-xs);
+}
+
+.timeline-date {
+    color: var(--color-accent);
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+}
+
+.timeline-item > p {
+    color: var(--color-text-muted);
+}
+
+.responsibilities {
+    color: var(--color-text-muted);
+
+    padding-left: var(--space-md);
+    margin-block: var(--space-sm) 0;
+}
+
+.responsibilities li {
+    margin-bottom: var(--space-xs);
+}
+
+.responsibilities li::marker {
+    color: var(--color-accent);
+}
+
+/* ========================================
+   13. BEYOND THE CODE
+   ======================================== */
+
+.personal-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+
+    gap: var(--space-md);
+}
+
+.personal-card {
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    padding: var(--space-md);
+
+    transition:
+        border-color var(--transition-normal) ease,
+        box-shadow var(--transition-normal) ease;
+}
+
+.personal-card:hover {
+    border-color: var(--color-accent);
+    box-shadow: var(--shadow-card);
+}
+
+.personal-card h3 {
+    color: var(--color-accent);
+    margin-bottom: var(--space-sm);
+}
+
+.personal-card p {
+    color: var(--color-text-muted);
+    margin-bottom: 0;
+}
+
+/* ========================================
+   14. CONTACT SECTION
+   ======================================== */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-section .section-description {
+    margin-inline: auto;
+    max-width: 650px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+    gap: var(--space-sm);
+}
+
+/* ========================================
+   15. FOOTER
+   ======================================== */
+
+.site-footer {
+    border-top: 1px solid var(--color-border);
+
+    padding: var(--space-lg) var(--space-md);
+
+    text-align: center;
+    color: var(--color-text-muted);
+
+    font-size: 0.9rem;
+}
+
+.site-footer p {
+    margin-bottom: var(--space-xs);
+}
+
+.site-footer a {
+    display: inline-block;
+    margin-top: var(--space-sm);
+
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+}
+
+/* ========================================
    RESPONSIVE LAYOUT - INITIAL RULES -- Always at the end
    ======================================== */
 
@@ -570,15 +789,44 @@ main > section:not(:last-child) {
     .featured-project {
         padding: var(--space-md);
     }
+
+    .timeline {
+        padding-left: 1.5rem;
+    }
+
+    .timeline-item::before {
+        left: calc(-1.5rem + 1px);
+    }
+
+    .timeline-item {
+        padding: var(--space-sm);
+    }
+
+    .contact-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact-links .btn {
+        width: 100%;
+    }
 }
 
+/* Respect user motion preferences */
 @media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
 
+    a,
+    .btn,
     .project-card,
-    .skill-card {
+    .skill-card,
+    .personal-card {
         transition: none;
     }
 
+    .btn:hover,
     .project-card:hover {
         transform: none;
     }
