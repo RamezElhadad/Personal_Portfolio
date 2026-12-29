@@ -175,16 +175,16 @@ main {
     padding-inline: var(--space-md);
 }
 
-main > section {
+main>section {
     padding-block: var(--space-xl);
     scroll-margin-top: 100px;
 }
 
-main > section:not(:last-child) {
+main>section:not(:last-child) {
     border-bottom: 1px solid var(--color-border);
 }
 
-main > section > h2::before {
+main>section>h2::before {
     content: "// ";
     color: var(--color-accent);
     font-family: var(--font-mono);
@@ -330,6 +330,46 @@ main > section > h2::before {
     display: none;
 }
 
+
+/* Mobile navigation toggle */
+
+.menu-toggle {
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 42px;
+    height: 42px;
+
+    background-color: var(--color-surface);
+    color: var(--color-accent);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-sm);
+
+    font-size: 1.25rem;
+    cursor: pointer;
+}
+
+.menu-toggle:hover {
+    border-color: var(--color-accent);
+}
+
+.menu-toggle[hidden] {
+    display: none;
+}
+
+.theme-toggle {
+    flex-shrink: 0;
+}
+.nav-links a.active {
+    color: var(--color-accent);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
 
 /* ========================================
    7. HERO SECTION
@@ -664,7 +704,7 @@ main > section > h2::before {
     font-size: 0.85rem;
 }
 
-.timeline-item > p {
+.timeline-item>p {
     color: var(--color-text-muted);
 }
 
@@ -771,6 +811,62 @@ main > section > h2::before {
     font-size: 0.85rem;
 }
 
+
+/* ========================================
+   BACK TO TOP BUTTON
+   ======================================== */
+
+.back-to-top {
+    position: fixed;
+
+    right: var(--space-md);
+    bottom: var(--space-md);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 46px;
+    height: 46px;
+
+    background-color: var(--color-accent);
+    color: var(--color-background);
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    font-size: 1.5rem;
+    cursor: pointer;
+
+    box-shadow: var(--shadow-card);
+
+    z-index: 200;
+
+    transition:
+        background-color var(--transition-normal) ease,
+        transform var(--transition-fast) ease;
+}
+
+.back-to-top:hover {
+    background-color: var(--color-accent-secondary);
+    transform: translateY(-3px);
+}
+
+.back-to-top[hidden] {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .back-to-top {
+        transition: none;
+    }
+
+    .back-to-top:hover {
+        transform: none;
+    }
+}
+
 /* ========================================
    RESPONSIVE LAYOUT - INITIAL RULES -- Always at the end
    ======================================== */
@@ -799,7 +895,7 @@ main > section > h2::before {
         grid-template-columns: 1fr;
     }
 
-    main > section {
+    main>section {
         scroll-margin-top: var(--space-sm);
     }
 }
@@ -863,5 +959,69 @@ main > section > h2::before {
     .btn:hover,
     .project-card:hover {
         transform: none;
+    }
+}
+
+/* Responsive mobile navigation */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        position: relative;
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: var(--space-sm);
+    }
+
+    .navbar .logo {
+        margin-right: auto;
+    }
+
+    /* Navigation remains accessible without JavaScript */
+
+    .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        order: 1;
+        width: 100%;
+    }
+
+    /* Enhanced navigation when JavaScript is available */
+
+    .navbar.menu-ready .menu-toggle:not([hidden]) {
+        display: inline-flex;
+    }
+
+    .navbar.menu-ready .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        width: 100%;
+
+        background-color: var(--color-surface);
+        border: 1px solid var(--color-border);
+        border-radius: var(--radius-md);
+
+        padding: var(--space-sm);
+
+        box-shadow: var(--shadow-card);
+
+        z-index: 100;
+    }
+
+    .navbar.menu-ready .nav-links.is-open {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 0.75rem;
     }
 }

@@ -27,7 +27,7 @@
 
             <a class="logo" href="#home">~/ramez</a>
 
-            <ul class="nav-links">
+            <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
@@ -38,6 +38,10 @@
             </ul>
             <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch to light mode" hidden>
                 <span id="theme-icon" aria-hidden="true">☀</span>
+            </button>
+            <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open navigation"
+                aria-expanded="false" aria-controls="nav-links" hidden>
+                <span id="menu-icon" aria-hidden="true">☰</span>
             </button>
         </nav>
 
@@ -830,6 +834,9 @@
         <a href="#home">Back to Top &uarr;</a>
 
     </footer>
+    <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" hidden>
+        <span aria-hidden="true">↑</span>
+    </button>
 
 </body>
 
